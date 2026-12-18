@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /images/
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /deals-api/
+Disallow: /images/originals/
+Disallow: /visit.php
+Disallow: /get.php
+Disallow: /delete.php
+Disallow: /amazon_updater.php
+Disallow: /*?q=
+Disallow: /*?f=
+Disallow: /*?grp=
+Disallow: /*?price=
+Disallow: /*?disc=
+Disallow: /*?rating=
+
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://discounted-products.liveblog365.com/sitemap.xml
